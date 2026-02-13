@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Latihan DOM</title>
+</head>
+<body>
+    <h1 id="judul">Judul Awal</h1>
+    <p id="paragraf-utama" class="paragraf">Ini paragraf asli yang akan diubah</p>
+
+    <ul id="daftar-buah">
+        <li>Apel</li>
+        <li id="pisang">Pisang</li>
+        <li>Anggur</li>
+    </ul>
+
+    <p id="hapus-ini" class="paragraf">paragraf ini akan dihapus oleh DOM</p>
+    
+    <script>
+        // document.getElementById("judul").textContent = "Latihan DOM JavaScrpit";
+
+        // document.getElementById("paragraf-utama").textContent = "Paragraf ini telah diubah oleh DOM.";
+
+        // document.getElementById("pisang").textContent = "Mangga"
+        
+        // const daftarbuah = document.getElementById("daftar-buah");
+        // const buahBaru = document.createElement("li");
+        // buahBaru.textContent ="Apel";
+        // daftarbuah.appendChild(buahBaru)
+
+        // const hapusParagraf = document.getElementById("hapus-ini");
+        // hapusParagraf.remove();
+
+        let judul = document.querySelector("#judul");
+        let paragraf_utama = document.querySelector("#paragraf_utama");
+        let paragraf = document.querySelector(".paragraf");
+
+        judul.textContent = "Latihan DOm JavaScript";
+        paragraf_utama.textContent = 
+        "Paragraf utama diubah dengan querySelector DOM";
+        // paragraf.style.color = "red";
+        paragraf.forEach((item) => {
+            item.style.color = "red";
+        });
+    </script>
+</body>
+</html>

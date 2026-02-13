@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tugas Grid 1</title>
+  <style>
+   body,
+      html {
+        margin: 0;
+        padding: 0;
+        font-size: 20px;
+        font-family: arial;
+        color: white;
+        text-transform: uppercase;
+        text-align: center;
+      }
+
+    .container {
+      display: grid;
+      grid-template-areas:
+        "nav header header"
+        "nav article aside"
+        "nav footer footer";
+      grid-template-columns: 150px 1fr 200px;
+      grid-template-rows: 100px 1fr 80px;
+      height: 100vh;
+      gap: 5px;
+    }
+
+    header {
+      grid-area: header;
+      background-color: #f5e57b;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    nav {
+      grid-area: nav;
+      background-color: #f7c6cc;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    article {
+      grid-area: article;
+      background-color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    aside {
+      grid-area: aside;
+      background-color: #53e5e0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    footer {
+      grid-area: footer;
+      background-color: #f5e57b;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <nav>Nav</nav>
+    <header>Header</header>
+    <article>Article</article>
+    <aside>Aside</aside>
+    <footer>Footer</footer>
+  </div>
+</body>
+</html>

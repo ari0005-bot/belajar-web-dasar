@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tugas Grid 2</title>
+  <style>
+    body,
+      html {
+        margin: 0;
+        padding: 0;
+        height: 100%;
+        font-size: 20px;
+        font-family: arial;
+        color: white;
+        text-transform: uppercase;
+        text-align: left;
+      }
+    .container {
+      display: grid;
+      grid-template-areas:
+        "header header"
+        "aside article"
+        "footer footer";
+      grid-template-columns: 1fr 1fr;
+      grid-template-rows: auto 400px auto;
+      padding: 10px;
+      background-color: rgb(12, 87, 110);
+      height: 100vh;
+    }
+
+    header {
+      grid-area: header;
+      background-color: rgb(139, 214, 40);
+      text-align: center;
+      padding: 20px;
+      color: white;
+      font-weight: bold;
+    }
+
+    aside {
+      grid-area: aside;
+      background-color: rgb(8, 8, 197);
+      color: white;
+      padding: 20px;
+    }
+
+    article {
+      grid-area: article;
+      background-color: rgb(91, 14, 114);
+      color: white;
+      padding: 20px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+
+    footer {
+      grid-area: footer;
+      background-color: rgb(148, 17, 28);
+      text-align: center;
+      padding: 15px;
+      color: white;
+    }
+
+    img {
+      width: 100px;
+      height: 100px;
+      object-fit: cover;
+      border: 2px solid white;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>Header</header>
+    <aside>Aside</aside>
+    <article>
+      <img src="footbal.png" alt="footbal">
+      <img src="Lamine Yamal.png" alt="lamine yamal">
+      <img src="Cristiano Ronaldo x Messi.png" alt="ronaldo messi">Article</article>
+    <footer>Footer</foot

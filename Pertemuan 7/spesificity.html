@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spesificity</title>
+    <style>
+       ul li.menu {
+    color: red;
+}
+
+ul li.menu.active {
+    color: blue;
+    font-weight: bold;
+}
+    </style>
+</head>
+<body>
+    <p class="paragraf" id="p1">
+      Lorem ipsum dolor sit amet consectetur adipisicing elit. Perferendis,
+      possimus! Quos, ex ducimus. Aliquid qui expedita officia repellendus,
+      facere possimus voluptatem similique necessitatibus inventore eum enim
+      eaque nulla alias dolorem. 
+    </p>
+    <p class="paragraf" id="p2">
+      Lorem ipsum dolor sit amet consectetur adipisicing elit. Quia odit amet
+      exercitationem, laudantium mollitia ipsam eum, possimus ex illo incidunt
+      quibusdam ea explicabo error reiciendis, vel officia nihil alias
+      molestiae.  
+    </p>
+
+    <ul>
+        <li class="menu active">Item 1</li>
+        <li class="menu">Item 2</li>
+        <li class="menu">Item 3</li>
+    </ul>
+   
+
+
+    body {
+  background-color: #1a82c755;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  color: #222;
+}
+
+header {
+  background: linear-gradient(90deg, #1a82c7 60%, #6dd5ed 100%);
+  color: #fff;
+  padding: 1.5em 2em 1em 2em;
+  border-bottom: 2px solid #1976b2;
+  margin-bottom: 0;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2.2em;
+  letter-spacing: 2px;
+}
+
+header p {
+  margin: 0;
+  font-size: 1.1em;
+}
+
+nav {
+  margin-top: 1em;
+  margin-bottom: 20px;
+}
+
+nav a {
+  background: #fff;
+  color: #1976b2;
+  text-decoration: none;
+  padding: 0.5em 1em;
+  border-radius: 25px;
+  margin-right: 8px;
+  font-weight: 500;
+  transition: background 0.2s, color 0.2s;
+  border: 1px solid #1976b2;
+}
+
+nav a:hover {
+  background: #1976b2;
+  color: #fff;
+}
+
+.container {
+  display: flex;
+  gap: 2em;
+  padding: 2em;
+}
+
+main {
+  flex: 2;
+}
+
+aside {
+  flex: 1;
+  background: #e3f2fd;
+  padding: 1.5em;
+  border-radius: 12px;
+  box-shadow: 0 0 12px #1a82c730;
+  margin-bottom: 20px;
+}
+
+article {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 16px #1a82c730;
+  padding: 2em;
+  margin-bottom: 2em;
+}
+
+article header h2 {
+  color: #1976b2;
+  margin-bottom: 0.3em;
+}
+
+article header p {
+  font-size: 1em;
+  color: #555;
+}
+
+figure {
+  margin: 1em 0;
+  text-align: center;
+}
+
+figure img {
+  border-radius: 10px;
+  box-shadow: 0 2px 8px #1a82c755;
+  max-width: 100%;
+  height: auto;
+}
+
+section {
+  margin-bottom: 1.5em;
+}
+
+h3, h4 {
+  color: #1a82c7;
+  margin-top: 1em;
+}
+
+iframe, audio {
+  margin: 1em 0;
+  display: block;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px #1a82c730;
+}
+
+form {
+  background: #e3f2fd;
+  padding: 1em;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px #1a82c730;
+}
+
+fieldset {
+  border: 1.5px solid #1976b2;
+  border-radius: 8px;
+  padding: 1em;
+  background: #f6fbff;
+}
+
+legend {
+  color: #1976b2;
+  font-weight: bold;
+}
+
+label {
+  display: block;
+  margin-bottom: 0.5em;
+}
+
+textarea {
+  width: 100%;
+  border-radius: 6px;
+  border: 1px solid #1976b2;
+  padding: 0.5em;
+  font-size: 1em;
+}
+
+button[type="submit"] {
+  background: #1976b2;
+  color: #fff;
+  border: none;
+  border-radius: 25px;
+  padding: 0.5em 1.5em;
+  margin-top: 0.5em;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background 0.2s;
+}
+
+button[type="submit"]:hover {
+  background: #1a82c7;
+}
+
+aside h3 {
+  margin-top: 0;
+}
+
+aside ul, aside ol {
+  padding-left: 1.3em;
+}
+
+aside ul li, aside ol li {
+  margin-bottom: 0.7em;
+  font-size: 1em;
+}
+
+aside a {
+  color: #1976b2;
+  text-decoration: underline;
+  word-break: break-all;
+}
+
+footer {
+  background: linear-gradient(90deg, #6dd5ed 60%, #1a82c7 100%);
+  color: #fff;
+  text-align: center;
+  padding: 1em 0;
+  margin-top: 2em;
+  font-size: 1em;
+  letter-spacing: 1px;
+}
+
+@media (max-width: 900px) {
+  .container {
+    flex-direction: column;
+    gap: 1em;
+    padding: 1em;
+  }
+
+  main, aside {
+    flex: unset;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+  }
+  article {
+    padding: 1em;
+  }
+}
+</body>
+</html>

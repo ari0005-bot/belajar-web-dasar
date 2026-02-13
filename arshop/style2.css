@@ -1,0 +1,72 @@
+body {
+    background-color: grey;
+}
+
+nav {
+    background: blueviolet;
+    color: white;
+    display: flex;
+    padding: 12px;
+    display: flex;
+}
+
+ul {
+    display: flex;
+    height: 100PX;
+    font-size: 150%;
+    justify-content: center;
+    align-items: center;
+}
+
+li {
+    background-color: rgb(255, 255, 255);
+    border: 5px solid yellow;
+    color: rgb(0, 0, 0);
+    list-style-type: none;
+    text-align: right;
+    border-radius: 12px;
+    padding: 10px;
+    margin: 5px;
+}
+
+header {
+    background-image: url(bgr.png);
+    padding: 16px;
+    margin: 10px;
+}
+
+header h1 {
+    text-align: center;
+}
+
+header p {
+    text-align: center;
+    font-weight: bold;
+}
+
+
+section {
+    background-image: url(baground.png);
+}
+
+section h2 {
+    background-color: white;
+    padding: 12px;
+    margin: 0;
+    text-align: center;
+    padding: 30px;
+}
+
+img { 
+    padding: 30px;
+    margin: 10px;
+    background-color: grey;
+    display: flex;
+    height: 300px;
+    height: 300px;
+    border-radius: 50px;
+}
+
+
+
+

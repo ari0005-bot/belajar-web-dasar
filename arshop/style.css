@@ -1,0 +1,65 @@
+*, html {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: rgb(255, 255, 255);
+}
+
+header {
+    background-color: blueviolet;
+    padding: 30px;
+}
+
+header h2 {
+    background-color: white;
+    width: 100px;
+    color: black;
+    text-align: justify;
+    border-radius: 15px;
+}
+
+
+.ul-navbar {
+    display: flex;
+}   
+
+.li-navbar {
+    display: inline-block; 
+    padding: 10px;
+    margin: 5px;
+    background-color: rgb(255, 255, 255);
+    border: 5px solid yellow;
+    color: rgb(0, 0, 0);
+    border-radius: 50px;
+    
+}
+
+.container-content {
+    background-color: rgb(87, 88, 72);
+    display: flex;
+    padding: 50px;
+    justify-content: center;
+}
+
+.img-content {
+    padding: 20px;
+    width: 20%;
+    height: 30%;
+    border-radius: 100px;
+    transition: transform 0.5s cubic-bezier(.4,2,.5,.5), box-shadow 0.3s;
+    will-change: transform;
+    display: inline-block;
+    box-shadow: 0 2px 8px yellow;
+    transform: scale(1.15) rotate(5deg);
+    box-shadow: 0 8px 24px yellow;
+}
+
+footer {
+    background-color: blueviolet;
+    padding: 30px;
+    text-align: center;
+}
+
+

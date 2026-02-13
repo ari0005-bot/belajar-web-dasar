@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript</title>
+    <script>
+        const name = "ucup";
+        let age = 18;
+        var addres = "Depok";
+
+        console.log(`Halo nama saya ${name}, umur saya ${age} asal ${addres}`);
+        document.write("Hello, Ini tulisan dari JavaScript dibuat oleh Ucup");
+        document.title = "Belajar JavaScript";
+        document.body.innerHTML += "<h3>sub judul menggunakam DOM</h3>";
+
+        const jawab = confirm("Apakah kamu ingin menghapus data ini?")
+        if(jawab == true) {
+            alert("Data berhasil di hapus");
+        } else {
+            console.log("Data tidak jadi dihapus")
+        }
+        console.log(jawab)
+
+        // alert("Ini muncul setelah halaman tampil sepenuhnya");
+    </script>
+</head>
+<body>
+    <H1>JavaScript</H1>
+
+    <script>
+        console.log("Ini contoh penulisan script di body");
+        // alert("Ini muncul setelah halaman tampil");
+    </script>
+</body>
+</html>

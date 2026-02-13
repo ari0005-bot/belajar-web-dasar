@@ -1,0 +1,29 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body {
+    background-color: #eeeeee;
+}
+
+header {
+    background-color: #ffffff;
+}
+
+header .left .logo {
+    color: rgb(38, 165, 169);
+}
+
+header .right .user {
+    font-weight: bold;
+}
+
+nav {
+    background-color: rgb(38, 112, 118);
+    text-align: right;
+}
+
+nav a {
+    color: #eeeeee;
+    text-decoration: none;
+}

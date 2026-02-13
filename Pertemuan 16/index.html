@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Event Handler Javascript</title>
+    <script>
+      function penjumlahan() {
+        let strBil1 = document.getElementById("bil1").value;
+        let strBil2 = document.getElementById("bil2").value;
+
+        let bil1 = parseInt(strBil1);
+        let bil2 = parseInt(strBil2);
+        let bilHasil = bil1 + bil2;
+
+        document.getElementById("hasil").innerHTML = bilHasil;
+      }
+
+      function daftarsantri() {
+        let nama = document.querySelector("#nama").value;
+        let jenisKelamin = document.querySelector("input[name='gender']:checked").value;
+        let inp_tgl_lahir = document.querySelector("#tgl_lahir").value;
+        let inp_alamt = document.querySelector("#alamat").value;
+        let inp_pendidikan = document.querySelector("#pendidikan").value;
+
+          document.querySelector("#output_nama").textContent = inp_nama;
+          document.querySelector("#output_jenisKelamin").textContent = inp_jk;
+          document.querySelector("#output_tgl_lahir").textContent = inp_tgl_lahir;
+          document.querySelector("#alamat").textContent = inp_alamat;
+          document.querySelector("#pendidikan").textContent = inp_pendidikan;
+      } 
+
+      function ubahWarna() {
+        let bgColor = document.getElementById("bg-color");
+        let txtColor = document.getElementById("text-color");
+        console.log(bgColor);
+        console.log(txtColor);
+
+        document.body.style.backgroundColor = bgColor.value;
+        document.body.style.color = txtColor.value;
+
+      }
+
+      let judul = document.querySelector("#judul");
+      let tombol = document.querySelector("#tombol");
+      let selectpendidikan = document.querySelector("#selectpendidikan");
+      let output = document.querySelector("#output");
+      let button = document.querySelector("#btn");
+
+    //    menambahkan event handler dari javascript
+    tombol.addEventListener("click", function () {
+        judul.textContent = "tombol sudah diklik!"
+    });
+
+    selectpendidikan.addEventListener("change", function () {
+        output.textContent = selectpendidikan.value.toUpperCase();
+    })
+
+    button.addEventListener("mouseover", function () {
+        let x = Mathrandom() * (window.innerWidth - 100);
+        let y = Math.random() * (window.innerHeight - 50);
+
+        button.style.left = x + "px";
+        button.style.top = y + "px";
+    });
+    </script>
+  </head>
+  <body>
+    <h1>Event Handler Javascript</h1>
+    <h2>Kalkulator Penjumlahan</h2>
+    <form>
+      <label for="bil1">Bilangan 1</label>
+      <input type="number" id="bil1" />
+      <br />
+      <label for="bil2">Bilangan 2</label>
+      <input type="number" id="bil2" />
+      <br />
+      <button type="button" onclick="penjumlahan()">Hitung</button>
+      <br />
+      Hasil Penjumlahan : <span id="hasil"></span>
+      <br>
+      <br>
+    </form>
+        <h3>Form Pendaftaran Santri</h3>
+    <form>
+      <label for="nama">Nama</label>
+      <input type="text" id="nama" />
+      <br />
+      <label for="jk">Jenis Kelamin</label>
+      <br />
+      <input type="radio" name="gender" id="l" value="laki laki" />
+      <label for="l">Laki-laki</label>
+      <input type="radio" name="gender" id="p" value="perempuan" />
+      <label for="p">Perempuan</label>
+      <br />
+      <label for="tgl_lahir">Tanggal lahir</label>
+      <input type="date" id="tgl_lahir" />
+      <br />
+      <label for="alamat">Alamat</label>
+      <textarea id="alamat"></textarea>
+      <br />
+      <label for="pendidikan">Pendidikan Terakhir</label>
+      <select id="selectpendidikan">
+        <option value="sd">SD</option>
+        <option value="smp">SMP</option>
+        <option value="sma">SMA Sederajat</option>
+      </select>
+      <br />
+      <button id="btn" style="position: absolute">Dont touch me!</button>
+    </form>
+     <br />
+    <hr />
+    <table>
+      <tr align="left">
+        <th>Nama</th>
+        <td>:</td>
+        <td class="nama"></td>
+      </tr>
+      <tr align="left">
+        <th>Jenis Kelamin</th>
+        <td>:</td>
+        <td class="jk"></td>
+      </tr>
+      <tr align="left">
+        <th>Tanggal Lahir</th>
+        <td>:</td>
+        <td class="tgl_lahir"></td>
+      </tr>
+      <tr align="left">
+        <th>Alamat</th>
+        <td>:</td>
+        <td class="alamat"></td>
+      </tr>
+      <tr align="left">
+        <th>Pendidikan Terakhir</th>
+        <td>:</td>
+        <td class="pendidikan"></td>
+      </tr>
+    </table>
+
+    <h3>Ubah warna</h3>
+    <label for="bg-color">Warna Latar</label>
+    <input type="color" id="bg-color" onchange="ubahWarna()">
+    <br>
+    <label for="text-color">Warna Teks</label>
+    <input type="color" id="text-color" onchange="ubahWarna()">
+    <br>
+
+    <h3>Menggunakan Event Listener Javascript</h3>
+    <h4 id="judul">Belum diklik</h4>
+    <button id="tombol">Klik saya</button>
+  </body>
+</html>

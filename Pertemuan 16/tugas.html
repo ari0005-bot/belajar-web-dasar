@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Acak Warna</title>
+  <style>
+    body {
+      text-align: center;
+      font-family: Arial, sans-serif;
+      transition: background-color 0.5s;
+    }
+    button {
+      padding: 10px 20px;
+      font-size: 16px;
+      margin-top: 50px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <h1>Acak Warna</h1>
+  <button onclick="gachaWarna()">Gacha</button>
+
+  <script>
+    const colors = [
+      "beige", 
+      "cyan", 
+      "yellow", 
+      "pink", 
+      "green",
+      "blue", 
+      "red", 
+      "azure", 
+      "gold", 
+      "gray", 
+      "purple",
+      "white"
+    ];
+
+    function gachaWarna() {
+      const randomIndex = Math.floor(Math.random() * colors.length);
+      const randomColor = colors[randomIndex];
+      document.body.style.backgroundColor = randomColor;
+      alert("selamat anda mendapatkan warna🫣 " + randomColor);
+    }
+  </script>
+</body>
+</html>

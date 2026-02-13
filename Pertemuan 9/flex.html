@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flexbpx</title>
+    <style>
+      
+      .container {
+        width: 100%;
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        background-color: #920a92;
+        flex-direction: row;
+        align-items: center;
+        flex-wrap: wrap;
+        align-content: flex-start;
+      }
+
+      .container div {
+        width: 150px;
+        height: 100px;
+        margin: 10px;
+        background-color: orange;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+
+      .container div:hover {
+        background-color: aquamarine;
+        color: blue;
+      }
+
+      .container div:active {
+        background-color: #25a867;
+      }
+
+      .container div:visited {
+        background-color: tomato;
+      }
+
+      .container div:first-child {
+        background-color: aliceblue;
+      }
+
+      .container div:last-child {
+        background-color: chartreuse;
+      }
+
+      .container div:nth-last-child(5) {
+        background-color: deeppink;
+      }
+
+      .container div:nth-child(even) {
+        background-color: yellowgreen;
+      }
+
+      .item1 {
+        /* order: 2;
+        flex-grow: 1; */
+        flex: 1 0 200px;
+      }
+
+      .item2 {
+        /* order: 3;
+        flex-grow: 1; 
+        flex-basis: 100px; */
+        flex: 1 0 100px;
+      }
+
+      .item3 {
+        /* order: 1;
+        flex-shrink: 2; 
+        flex-basis: 300px; */
+        flex: 0 1 300px;
+      }
+    </style>
+</head>
+<body>
+   <div class="container">
+      <div class="item1"><a href="http://">link</a></div>
+      <div class="item2">2</div>
+      <div class="item3">3</div>
+      <div class="item1">4</div>
+      <div class="item2">5</div>
+      <div class="item3">6</div>
+      <div class="item1">7</div>
+      <div class="item2">8</div>
+      <div class="item3">9</div>
+      <div class="item3">10</div>
+      <div class="item3">11</div>
+</body>
+</html>

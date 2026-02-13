@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Table</title>
+</head>
+<body>
+    <!-- Membuat tabel -->
+    <table border="1"
+    cellspacing="0"
+    cellspadding="10" 
+    style="border: 1px solid red;"
+      <tr>
+        <th>Kolom 1</th>
+        <th>Kolom 2</th>
+        <th>Kolom 3</th>
+      </tr>
+      <tr>
+        <td>Baris 1, Kolom 1</td>
+        <td>Baris 1, Kolom 2</td>
+        <td>Baris 1, Kolom 3</td>
+      </tr>
+      <tr>
+        <td>Baris 2, Kolom 1</td>
+        <td>Baris 2, Kolom 2</td>
+        <td>Baris 2, Kolom 3</td>
+      </tr>
+      <tr>
+        <td>Baris 3, Kolom 1</td>
+        <td>Baris 3, Kolom 2</td>
+        <td>Baris 3, Kolom 3</td>
+      </tr>
+    </table>
+
+<h3>Menggabungkan Kolom Pake colspan</h3>
+
+    <table border="1" cellspacing="0" cellpadding="10">
+      <tr>
+        <td></td>
+        <td></td>
+        <td colspan="2">Menggabungkan kolom</td>
+      </tr>
+      <tr>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+      </tr>
+      <tr>
+        <td></td>
+        <td></td>
+        <td rowspan="2">menggabungkan baris</td>
+        <td></td>
+      </tr>
+      <tr>
+        <td></td>
+        <td></td>
+        <td></td>
+      </tr>
+    </table>
+
+    <h3>Menggunakan Teks Semantik</h3>
+    <table border="1" cellspacing="0" cellpadding="10">
+        <thead>
+            <th>No</th>
+            <th>Nama</th>
+            <th>Jurusan</th>
+        </thead>
+        <tbody>
+            <tr>
+            <td>1</td>
+            <td>Ucup</td>
+            <td>PPW</td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>Budi</td>
+                <td>PSJ</td>
+            </tr>
+            <tr>
+                <td>3</td>
+                <td>Bambang</td>
+                <td>PPM</td>
+            </tr>
+        </tbody>
+        <tfoot>
+            <tr>
+                <td colspan="2">Total Mahasantri</td>
+                <td>3</td>
+            </tr>
+        </tfoot>
+    </table>
+</body>
+</html>

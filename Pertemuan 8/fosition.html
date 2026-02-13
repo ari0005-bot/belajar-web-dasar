@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Positoning</title>
+    <style>
+        body {
+            height: 1500px;
+        }
+        div {
+            height: 150px;
+            width: 150px;
+        }
+
+        .box1 {
+            position: fixed;
+            background-color: red;
+        }
+
+        .box2 {
+            background-color: yellow;
+        }
+
+        .box3 {
+            background-color: green;
+            position: relative;
+            top: 40px;
+            left: 20px;
+        }
+
+        .box4 {
+            position: sticky;
+            top:0;
+            background-color: blue;
+        }
+
+        .container {
+            background-color: orange;
+            height: 80vh;
+            width: 70vw;
+        }
+        
+        .box5 {
+            background-color: skyblue;
+            width: 150px;
+            height: 150px;
+
+        }
+
+        p {
+            background-color: greenyellow;
+            margin: 50px 80px 100px 150px;
+            padding: 200px;
+        }
+    </style>
+</head>
+<body>
+        <div class="box1"></div>
+        <div class="box2"></div>
+        <div class="box3"></div>
+        <div class="box4"></div> 
+    
+
+        <div class="container">
+            <p>
+                Lorem ipsum dolor sit amet consectetur, adipisicing elit. Fugit debitis perspiciatis cupiditate praesentium quia dicta incidunt nisi consequuntur quasi. Deleniti blanditiis sequi fugiat quia. Nostrum ullam fugit id doloremque quisquam.
+            </p>
+            <div class="box5"></div>
+        </div>
+</body>
+</html>

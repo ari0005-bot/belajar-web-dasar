@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Latihan DOM Lanjutan</title>
+  </head>
+  <body>
+    <h2 class="judul">Belajar DOM</h2>
+    <div id="container">
+      <p class="teks">Ini paragraf pertama.</p>
+      <p class="teks2">Ini paragraf kedua.</p>
+      <p class="teks">Ini paragraf ketiga.</p>
+    </div>
+
+    <ul id="daftar-hewan">
+      <li>Kucing</li>
+      <li>Harimau</li>
+      <li>Gajah</li>
+    </ul>
+
+    <div id="kosong"></div>
+
+    <script>
+        
+      // 1. Ubah isi h2 menjadi "DOM JavaScript Lanjutan"
+      let judul = document.querySelector("h2.judul");
+      judul.textContent = "DOM JavaScript Lanjutan";
+
+      // 2. Ganti teks paragraf kedua menjadi "Paragraf ini telah diupdate"
+      let pKedua = document.querySelector("p.teks2");
+      pKedua.textContent = "paragraf ini telah di update"
+
+      // 3. Tambahkan elemen paragraf baru di dalam <div id="container"> dengan teks "Paragraf tambahan dari DOM"
+      let container = document.getElementById('container');
+      let pBaru = document.createElement('p');
+      pBaru.textContent = 'Paragraf tambahan dari DOM';
+      container.appendChild(pBaru);
+
+      // 4. Hapus hewan terakhir dari daftar
+      let daftarHewan = document.getElementById('daftar-hewan');
+      let hewanTerakhir = daftarHewan.lastElementChild;
+      hewanTerakhir.remove();
+
+      // 5. Tambahkan elemen <h3> baru di dalam <div id="kosong"> dengan teks "Elemen baru berhasil ditambahkan!"
+      let div = document.getElementById("kosong");
+      let lBaru = document.createElement("h3");
+      lBaru.textContent = "Elemen baru berhasil ditambahkan!";
+      div.appendChild(lBaru);
+      
+      // 6. Gunakan querySelectorAll untuk mengubah warna semua paragraf menjadi biru dan ukuran font menjadi 18px
+      let p = document.querySelectorAll("p");
+         p.forEach(element => {
+         element.style.color = "blue"
+         element.style.fontSize = "18px"
+     });
+
+    </script>
+  </body>
+</html>
